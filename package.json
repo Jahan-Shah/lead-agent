@@ -1,0 +1,30 @@
+{
+  "name": "lead-agent",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "agent": "tsx src/run.ts",
+    "pipeline": "tsx src/pipeline.ts view",
+    "approve": "tsx src/pipeline.ts approve",
+    "reject": "tsx src/pipeline.ts reject",
+    "sent": "tsx src/pipeline.ts sent",
+    "smoke": "tsx scripts/smoke.ts",
+    "typecheck": "tsc",
+    "reset": "rm -f data/crm.db pipeline.md"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/server": "^2.6.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

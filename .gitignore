@@ -1,0 +1,4 @@
+node_modules/
+data/
+.mcp.runtime.json
+pipeline.md
